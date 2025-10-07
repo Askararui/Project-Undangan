@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Undangan Pernikahan Sholihul & Angelita</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- COVER -->
+  <section id="cover" class="cover">
+    <img src="img/cover.jpg" alt="Cover" class="cover-bg">
+    <div class="overlay"></div>
+    <canvas id="bokeh"></canvas>
+    <div class="cover-content fade-in">
+      <h1 class="judul">Undangan Pernikahan</h1>
+      <h2 class="nama">Sholeh & Angel</h2>
+      <button onclick="bukaUndangan()" class="btn">Buka Undangan</button>
+    </div>
+  </section>
+      
+  
+  <!-- MUSIK LATAR -->
+  <div class="music-player">
+  <iframe width="0" height="0" 
+    src="https://youtu.be/cNGjD0VG4R8?si=gw5uMCEGicWzZpOb" 
+    frameborder="0" allow="autoplay">
+  </iframe>
+</div>
+
+
+  <!-- ISI UNDANGAN -->
+  <main id="main-content" class="hidden">
+    
+    <!-- PEMBUKA -->
+    <section class="intro scroll-animate">
+      <p>Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan kami yang insyaAllah akan dilaksanakan pada:</p>
+    </section>
+
+    <!-- MEMPELAI -->
+<section class="couple-section">
+  <div class="couple-container">
+    <div class="groom">
+      <img src="img/groom.jpg" alt="Foto Sholihul Hadi">
+      <h2>Sholihul Hadi</h2>
+      <p>Putra dari Bapak Suparmin & Ibu Suhartini</p>
+      <a href="https://www.instagram.com/sholeh_mbiyo" target="_blank" class="ig-link">@sholeh_mbiyo</a>
+    </div>
+
+    <div class="and-symbol">&amp;</div>
+
+    <div class="bride">
+      <img src="img/bride.jpg" alt="Foto Angelita Agustin">
+      <h2>Angelita Agustin</h2>
+      <p>Putri dari Bapak Saru & Ibu Sudarwati</p>
+      <a href="https://www.instagram.com/angelitaaaa_" target="_blank" class="ig-link">@angelitaaaa_</a>
+    </div>
+  </div>
+</section>
+
+<div class="floating-petals"></div>
+<Script>floating-petals.js</Script>
+
+    <!-- ACARA -->
+    <section class="acara scroll-animate scroll-animate-delay-2">
+      <h2>Akad Nikah</h2>
+      <p><strong>Tanggal:</strong> Jumat, 7 November 2025</p>
+      <p><strong>Waktu:</strong> 08.00 – selesai</p>
+      <p><strong>Tempat:</strong> Dusun Gundi Rt 04 Rw 04 desa SengonWetan kec.kradenan kab.grobogan jawa tengah</p>
+      <p><strong>Hiburan:</strong> Siang [Campursari] Malam [Krawitan orjen]</p>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3959.0059990478353!2d111.1615361735688!3d-7.125300269876535!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zN8KwMDcnMzEuMSJTIDExMcKwMDknNTAuOCJF!5e0!3m2!1sid!2sid!4v1759815078493!5m2!1sid!2sid" width="100%" height="250" style="border:0;" allowfullscreen></iframe>
+    </section>
+
+    <!-- PERJALANAN CINTA -->
+    <section class="journey scroll-animate scroll-animate-delay-3">
+      <h2>Perjalanan Cinta Kami</h2>
+      <div class="timeline">
+        <div class="event">
+          <h3>Pertemuan Pertama</h3>
+          <p>Kami pertama kali bertemu pada tahun 01 September 2021.</p>
+        </div>
+        <div class="event">
+          <h3>Awal Hubungan</h3>
+          <p>Seiring berjalannya waktu, kami semakin dekat dan memutuskan untuk menjalin hubungan yang serius.</p>
+        </div>
+        <div class="event">
+          <h3>Lamaran</h3>
+          <p>Pada 8 Mei 2024, Sholihul menyampaikan niat baik kepada Angelita dan keluarganya.</p>
+        </div>
+        <div class="event">
+          <h3>Hari Bahagia</h3>
+          <p>Dan akhirnya, kami akan mengikat janji suci pada 7 November 2025.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERI FOTO -->
+    <section class="album scroll-animate scroll-animate-delay-4">
+      <h2>Galeri Foto</h2>
+      <div class="gallery">
+        <img src="img/foto1.jpg" alt="Foto 1">
+        <img src="img/foto2.jpg" alt="Foto 2">
+        <img src="img/foto3.jpg" alt="Foto 3">
+        <img src="img/foto4.jpg" alt="Foto 4">
+        <img src="img/foto5.jpg" alt="Foto 5">
+      </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="countdown fade-in">
+      <h2>Menuju Hari Bahagia</h2>
+      <div id="timer" class="timer-box">
+        <div><span id="days">00</span><p>Hari</p></div>
+        <div><span id="hours">00</span><p>Jam</p></div>
+        <div><span id="minutes">00</span><p>Menit</p></div>
+        <div><span id="seconds">00</span><p>Detik</p></div>
+      </div>
+    </section>
+
+    <!-- KIRIM KADO -->
+    <section class="gift scroll-animate">
+      <h2>Kirim Kado</h2>
+      <p>Doa dan restu Anda merupakan hadiah terindah bagi kami.  
+      Namun, jika berkenan mengirim tanda kasih, dapat melalui:</p>
+      <div class="gift-box">
+        <p><strong>BCA:</strong> 1234567890 a.n. Sholihul Hadi</p>
+        <img src="img/qris.png" alt="QRIS" width="150">
+      </div>
+    </section>
+
+    <!-- PENUTUP -->
+    <section class="penutup scroll-animate">
+      <p>Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu untuk keberkahan pernikahan kami.</p>
+      <p>Atas kehadiran dan doa restunya kami ucapkan terima kasih.</p>
+      <p>Wassalamu’alaikum Warahmatullahi Wabarakatuh.</p>
+    </section>
+
+    <footer>
+      <p1>© 2025 Sholihul & Angelita Wedding Invitation</p1>
+    </footer>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
